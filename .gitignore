@@ -1,0 +1,50 @@
+# Служебное
+.claude/
+.agents/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+temp/
+tests/
+
+# Ключи
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.pfx
+*.p12
+client_secret*.json
+credentials.json
+token.json
+
+# Редакторы
+.vscode/
+.idea/
+
+# Мусор ОС и Office
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+~$*
+
+# Логи и временные
+*.log
+*.tmp
+*.bak
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Зависимости и сборка
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+env/
+dist/
+build/
